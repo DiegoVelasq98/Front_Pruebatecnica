@@ -1,0 +1,17 @@
+<div class="container">
+  <h3>Carrito</h3>
+  <table class="table table-striped mt-3">
+    <thead>
+      <tr><th>Producto</th><th>Precio</th><th>Cantidad</th><th></th></tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of carrito">
+        <td>{{item.nombreProducto}}</td>
+        <td>Q{{item.precio}}</td>
+        <td>{{item.cantidad}}</td>
+        <td><button class="btn btn-danger btn-sm" (click)="eliminar(item.id)">Eliminar</button></td>
+      </tr>
+    </tbody>
+  </table>
+  <button class="btn btn-primary" (click)="checkout()">Finalizar Compra</button>
+</div>
